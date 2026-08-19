@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Vaishu 🎀</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/loading.css">
+    <link rel="stylesheet" href="./css/login.css">
+    <link rel="stylesheet" href="./css/birthday.css">
+</head>
+
+<body>
+
+    <main id="app">
+
+        <section id="loading-screen" class="screen">
+            <div class="loading-content">
+
+                <div class="loading-heart">♡</div>
+
+                <p class="loading-small">
+                    something special is loading...
+                </p>
+
+                <h1>
+                    For Vaishu
+                </h1>
+
+                <div class="loading-line">
+                    <span id="loading-progress"></span>
+                </div>
+
+                <p class="loading-percent" id="loading-percent">
+                    0%
+                </p>
+
+            </div>
+        </section>
+
+        <section id="login-screen" class="screen hidden">
+
+            <div class="login-wrapper">
+
+                <div class="login-image">
+                    <img src="./assets/images/login-photo.jpg" alt="Vaishu">
+                </div>
+
+                <div class="login-content">
+
+                    <p class="login-tag">
+                        A little surprise for you 
+                    </p>
+
+                    <h2>
+                        Hey, Vaishu! 🎀
+                    </h2>
+
+                    <p class="login-message">
+                        Someone made something special for you...
+                    </p>
+
+                    <div class="password-box">
+
+                        <input
+                            type="password"
+                            id="birthday-password"
+                            placeholder="Enter your birthday"
+                            autocomplete="off"
+                        >
+
+                        <button
+                            type="button"
+                            id="toggle-password"
+                            aria-label="Show password"
+                        >
+                            👁
+                        </button>
+
+                    </div>
+
+                    <button
+                        id="unlock-button"
+                        class="unlock-button"
+                        type="button"
+                    >
+                        Unlock my surprise
+                        <span>→</span>
+                    </button>
+
+                    <p
+                        id="login-error"
+                        class="login-error"
+                    ></p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="birthday-screen" class="hidden">
+
+            <div class="birthday-intro">
+
+                <div class="intro-particles"></div>
+
+                <p class="intro-small">
+                    Finally... you're here 
+                </p>
+
+                <h1>
+                    Happy Birthday,
+                    <span>Vaishu</span> 🎀
+                </h1>
+
+                <p class="intro-text">
+                    I made a little something for you...
+                </p>
+
+                <button id="start-surprise" class="start-surprise">
+                    Let's see it
+                    <span>♡</span>
+                </button>
+
+            </div>
+
+        </section>
+        
+        <section id="note-screen" class="screen hidden">
+
+            <div class="note-scene">
+
+                <p class="note-small">
+                    Before anything else...
+                </p>
+
+                <h2>
+                    I have a little something to say. 💌
+                </h2>
+
+                <div class="envelope" id="envelope">
+
+                    <div class="envelope-back"></div>
+
+                    <div class="letter">
+
+                        <div class="letter-content">
+
+                            <span class="letter-heart">♡</span>
+
+                            <h3>
+                                Dear Vaishu,
+                            </h3>
+
+                            <p class="letter-text">
+                                Today is your day, and I wanted to make
+                                something a little different for you.
+                                Something that you can keep and come back
+                                to whenever you want a little smile.
+                            </p>
+
+                            <p class="letter-text">
+                                There's a lot more I want to say...
+                                but let's take it one little surprise at a time. ♡
+                            </p>
+
+                            <button
+                                id="continue-from-note"
+                                class="continue-note"
+                                type="button"
+                            >
+                                Continue
+                                <span>→</span>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div class="envelope-front"></div>
+
+                    <div class="envelope-flap"></div>
+
+                </div>
+
+                <p class="note-hint">
+                    Tap the envelope to open it
+                </p>
+
+            </div>
+
+        </section>
+
+        <section id="memories-screen" class="screen hidden">
+
+            <div class="memories-intro">
+
+                <p class="memories-small">
+                    A few moments worth keeping 
+                </p>
+
+                <h2>
+                    Little pieces of us
+                </h2>
+
+                <p class="memories-text">
+                    Some memories deserve a little more than
+                    just a place in the gallery.
+                </p>
+
+                <div class="memory-stack">
+
+                    <div class="memory-card memory-card-1">
+                        <div class="memory-photo">
+                            <img
+                                src="./assets/images/memory-1.jpg"
+                                alt="A memory together"
+                            >
+                        </div>
+
+                        <div class="memory-caption">
+                            <span>01</span>
+                            <p>A little moment...</p>
+                        </div>
+                    </div>
+
+
+                    <div class="memory-card memory-card-2">
+                        <div class="memory-photo">
+                            <img
+                                src="./assets/images/memory-2.jpg"
+                                alt="Another memory together"
+                            >
+                        </div>
+
+                        <div class="memory-caption">
+                            <span>02</span>
+                            <p>One of those days ♡</p>
+                        </div>
+                    </div>
+
+
+                    <div class="memory-card memory-card-3">
+                        <div class="memory-photo">
+                            <img
+                                src="./assets/images/memory-3.jpg"
+                                alt="A third memory together"
+                            >
+                        </div>
+
+                        <div class="memory-caption">
+                            <span>03</span>
+                            <p>Just us being us.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <p class="memory-hint">
+                    Tap a memory to bring it forward ✨
+                </p>
+                <button
+                    id="continue-to-tree"
+                    class="continue-memory"
+                    type="button"
+                >
+                    There's more...
+                    <span>→</span>
+                </button>
+
+            </div>
+
+        </section>
+
+        <section id="tree-screen" class="screen hidden">
+
+            <div class="tree-scene">
+
+                <div class="tree-heading">
+                    <p class="tree-small">
+                        Some things grow with time ✨
+                    </p>
+
+                    <h2>
+                        Our little tree
+                    </h2>
+
+                    <p class="tree-text">
+                        Tap the little buds and see what grew here.
+                    </p>
+                </div>
+
+                <div class="tree-wrapper">
+
+                    <div class="tree-art">
+
+                        <img
+                            src="./assets/images/memory-tree.png"
+                            alt="Our little memory tree"
+                        >
+
+                        <button
+                            class="tree-hotspot hotspot-1"
+                            data-memory="1"
+                            aria-label="Open memory 1"
+                            type="button"
+                        ></button>
+
+                        <button
+                            class="tree-hotspot hotspot-2"
+                            data-memory="2"
+                            aria-label="Open memory 2"
+                            type="button"
+                        ></button>
+
+                        <button
+                            class="tree-hotspot hotspot-3"
+                            data-memory="3"
+                            aria-label="Open memory 3"
+                            type="button"
+                        ></button>
+
+                        <button
+                            class="tree-hotspot hotspot-4"
+                            data-memory="4"
+                            aria-label="Open memory 4"
+                            type="button"
+                        ></button>
+
+                        <div
+                            id="tree-memory"
+                            class="tree-memory hidden"
+                        >
+
+                            <button
+                                id="close-tree-memory"
+                                type="button"
+                                aria-label="Close memory"
+                            >
+                                ×
+                            </button>
+
+                            <span id="tree-memory-number">
+                                01
+                            </span>
+
+                            <p id="tree-memory-text">
+                                A little memory waiting here... ♡
+                            </p>
+
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <p class="tree-hint">
+                    Tap a bud to discover a memory
+                </p>
+
+                <button
+                    id="continue-to-wishes"
+                    class="continue-tree"
+                    type="button"
+                >
+                    Continue
+                    <span>→</span>
+                </button>
+
+            </div>
+
+        </section>
+
+        <section id="wishes-screen" class="screen hidden">
+
+            <div class="wishes-scene">
+
+                <p class="wishes-small">
+                    And now, the important part ✨
+                </p>
+
+                <h2>
+                    A birthday wish,
+                    <span>just for you.</span>
+                </h2>
+
+                <div
+                    class="wish-card"
+                    id="wish-card"
+                    tabindex="0"
+                >
+
+                    <div class="wish-card-front">
+
+                        <span class="wish-icon">
+                            ♡
+                        </span>
+
+                        <p>
+                            Tap to open
+                        </p>
+
+                    </div>
+
+
+                    <div class="wish-card-back">
+
+                        <span class="wish-sparkle">
+                            ✦
+                        </span>
+
+                        <p>
+                            May this year bring you
+                            more reasons to smile,
+                            more moments worth remembering,
+                            and everything you've been
+                            quietly wishing for. ♡
+                        </p>
+
+                        <span class="wish-signature">
+                            — From someone who cares 🎀
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <p class="wish-hint">
+                    There's something waiting inside...
+                </p>
+
+            </div>
+
+        </section>
+
+        <section id="gift-screen" class="screen hidden">
+
+            <div class="gift-scene">
+
+                <p class="gift-small">
+                    One last thing... 🍫
+                </p>
+
+                <h2>
+                    I couldn't send you
+                    <span>a chocolate.</span>
+                </h2>
+
+                <p class="gift-text">
+                    So I made you one instead.
+                </p>
+
+
+                <div
+                    id="chocolate-gift"
+                    class="chocolate-gift"
+                    tabindex="0"
+                >
+
+                    <div class="chocolate-wrapper">
+
+                        <div class="chocolate-shine"></div>
+
+                        <div class="chocolate-bar">
+
+                            <span></span>
+                            <span></span>
+                            <span></span>
+
+                            <span></span>
+                            <span></span>
+                            <span></span>
+
+                        </div>
+
+                    </div>
+
+                    <p class="chocolate-label">
+                        Tap to unwrap
+                    </p>
+
+                </div>
+
+
+                <div
+                    id="chocolate-message"
+                    class="chocolate-message hidden"
+                >
+
+                    <span>🍫</span>
+
+                    <p>
+                        This one is virtual...
+                        <br>
+                        but the real treat is on its way. ♡
+                    </p>
+
+                    <p class="transfer-hint">
+                        Check your account 😉
+                    </p>
+
+                    <button
+                        id="finish-surprise"
+                        type="button"
+                        class="continue-gift"
+                    >
+                        One last thing
+                        <span>♡</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="final-screen" class="screen hidden">
+
+            <div class="final-scene">
+
+                <div class="final-heart">
+                    ♡
+                </div>
+
+                <p class="final-small">
+                    And that's it... ✨
+                </p>
+
+                <h2>
+                    Happy Birthday,
+                    <span>Vaishu 🎀</span>
+                </h2>
+
+                <p class="final-message">
+                    I hope this little surprise
+                    made you smile.
+                    isse zyada abhi filhal me kuchh nhi kr skta
+                    agr saath hote to kuchh bahut badhiya sochta
+                </p>
+
+                <p class="final-note">
+                    You deserve all the happiness,
+                    laughter and beautiful moments
+                    this year can bring. ♡
+                </p>
+
+                <p class="final-signature">
+                    — With lots of love your fav- bandar🐒 vishu🙂.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+    <script src="./js/loading.js"></script>
+    <script src="./js/login.js"></script>
+    <script src="./js/main.js"></script>
+
+</body>
+</html>
